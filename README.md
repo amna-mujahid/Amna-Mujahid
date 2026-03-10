@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi 👋 I'm Amna
 
-<!--
-**amna-mujahid/Amna-Mujahid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 Passionate **Data Science Learner**
+🤖 Interested in **Machine Learning & AI**
+🌍 Based in Pakistan
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 🔭 I’m currently working on **Data Science and Machine Learning projects**
+* 🌱 I’m learning **Python, Data Analysis, and Machine Learning**
+* 👯 I’m looking to collaborate on **open-source data science projects**
+* 📊 I enjoy turning **data into meaningful insights**
+* ⚡ Fun fact: I love exploring data and finding hidden patterns
+
+---
+
+## 🛠 Tech Stack
+
+**Languages & Tools**
+
+Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-Learn | SQL | Git | GitHub | Jupyter Notebook
+
+---
+
+## 📂 Data Science Projects
+
+* 📈 Data Analysis Project
+* 🤖 Machine Learning Model
+* 📊 Data Visualization Dashboard
+* 🔍 Exploratory Data Analysis (EDA)
+
